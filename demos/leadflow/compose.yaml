@@ -1,0 +1,7 @@
+services:
+  api:
+    build: .
+    environment:
+      API_KEY: ${API_KEY:?Set API_KEY to at least 16 characters}
+    ports:
+      - "127.0.0.1:8080:8080"
